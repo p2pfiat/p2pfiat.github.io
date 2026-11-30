@@ -8,8 +8,8 @@
     <link rel="apple-touch-icon" href="./favicon.jpg" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>p2pFiat — Self-Custody USD on Arkade</title>
-    <script type="module" crossorigin src="./assets/index-DABbiJdp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cmy0AfQ1.css">
+    <script type="module" crossorigin src="./assets/index-BZp6TFew.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BOgOlUht.css">
   </head>
   <body>
     <div id="app">
@@ -39,8 +39,6 @@
           </div>
         </div>
       </header>
-
-      <div id="lp-status-feed" class="lp-status-feed hidden" role="status"></div>
 
       <section id="onboarding-card" class="card hidden" style="text-align:left">
         <div style="margin-bottom:14px">
@@ -123,14 +121,15 @@
 
         <div id="stable-drawer-slot" class="drawer-slot"></div>
 
-        <div class="vault-bridge">
-          <button id="btn-to-sats" class="arrow-pill vertical orange" title="Show your bitcoin and positions">↓ To BTC / Sats</button>
-          <button id="btn-to-fiat" class="arrow-pill vertical hidden" title="Lock BTC into USD/EUR backed by BTC">↑ To USD</button>
-        </div>
         <button id="simple-hint" class="simple-hint hidden" type="button"></button>
         <button id="advanced-toggle" class="advanced-toggle" type="button" aria-expanded="false"><span class="caret">▸</span> Advanced</button>
 
         <div id="advanced-balance" class="adv hidden">
+        <div class="vault-bridge fiat-bridge">
+          <button id="btn-to-sats" class="arrow-pill vertical orange" title="Show your bitcoin and positions">↓ To BTC / Sats</button>
+          <button id="btn-to-fiat" class="arrow-pill vertical hidden" title="Lock BTC into USD/EUR backed by BTC">↑ To USD</button>
+        </div>
+
         <div class="tier-box tier-spending">
           <div class="tier-info">
             <div class="tier-label">⚡ Spending BTC</div>
@@ -373,6 +372,8 @@
         <div class="action-row">
           <button id="open-btn" class="btn primary">Lock USD Now</button>
         </div>
+
+        <div id="lp-status-feed" class="lp-status-feed hidden" role="status"></div>
 
         <div class="ob-footer-bar">
           <button id="ob-toggle-btn" class="link-btn">Compare Offers (loading…) ▾</button>
