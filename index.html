@@ -8,8 +8,8 @@
     <link rel="apple-touch-icon" href="./favicon.jpg" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>p2pFiat — Self-Custody USD on Arkade</title>
-    <script type="module" crossorigin src="./assets/index-o-vmVGGX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CjOv39LX.css">
+    <script type="module" crossorigin src="./assets/index-BjgbCJJz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bsgvnlay.css">
   </head>
   <body>
     <div id="app">
@@ -112,6 +112,7 @@
           <div class="tier-right">
             <strong id="pegged-usd" class="tier-amount accent-green">$0.00</strong>
             <div id="pegged-sats" class="muted tier-sub">≈ 0 sats</div>
+            <div id="pending-stable" class="pending-delta hidden"></div>
             <div class="mini-actions">
               <button id="stable-recv-toggle" class="arrow-pill">Receive</button>
               <button id="stable-send-toggle" class="arrow-pill">Send</button>
@@ -139,6 +140,7 @@
           <div class="tier-right">
             <strong id="avail-sats" class="tier-amount">0 sats</strong>
             <div id="avail-fiat" class="muted tier-sub">≈ $0.00</div>
+            <div id="pending-spending" class="pending-delta hidden"></div>
             <div class="mini-actions">
               <button id="deposit-toggle" class="arrow-pill">Receive</button>
               <button id="send-toggle" class="arrow-pill">Send</button>
@@ -163,6 +165,7 @@
           <div class="tier-right">
             <strong id="vault-sats" class="tier-amount">0 sats</strong>
             <div id="vault-fiat" class="muted tier-sub">≈ $0.00</div>
+            <div id="pending-vault" class="pending-delta hidden"></div>
             <div class="mini-actions">
               <button id="vault-recv-toggle" class="arrow-pill">Receive</button>
               <button id="vault-send-toggle" class="arrow-pill">Send</button>
@@ -188,6 +191,7 @@
             <div class="tier-right">
               <strong id="long-sats" class="tier-amount">0 sats</strong>
               <div id="long-fiat" class="muted tier-sub">≈ $0.00</div>
+              <div id="pending-long" class="pending-delta hidden"></div>
             </div>
           </div>
           <div class="long-gauge">
