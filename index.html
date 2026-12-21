@@ -12,7 +12,7 @@
     <link rel="apple-touch-icon" href="./favicon.jpg" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>p2pFiat — Self-Custody USD on Arkade</title>
-    <script type="module" crossorigin src="./assets/index-D3ZdwlTL.js"></script>
+    <script type="module" crossorigin src="./assets/index-D2Mtp6Bu.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BDtC4FJJ.css">
   </head>
   <body>
@@ -728,6 +728,13 @@
           <label for="open-mode-select">Open mode for new positions</label>
           <select id="open-mode-select"></select>
           <div id="open-mode-detail" class="muted" style="font-size:0.76rem;line-height:1.4;margin-top:4px"></div>
+        </div>
+
+        <div class="field" style="margin:12px 0">
+          <label class="autoroll-toggle" title="A Fast-opened contract coin can take more exit steps than the watchtower can pay for. When checked, the app then puts it in the next Arkade batch at once, and you pay the Arkade fee (about 0.2% of the contract) from Spending. When unchecked, the app waits until that is free (under 6 days left), and you can still do it yourself with the button at the position.">
+            <input type="checkbox" id="auto-paid-anchor" checked />
+            <span>Pay to put a coin in a batch when it is too deep for the watchtower (about 0.2%)</span>
+          </label>
         </div>
 
         <div class="field" style="margin:12px 0">
